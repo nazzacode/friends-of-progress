@@ -7,6 +7,10 @@ Optional: luma (calendar api_id → avatar, cover, events link), image / avatar 
 fit: "contain" (logo images that crop badly).
 Hero = image > og:image > Luma cover > homepage screenshot (headless Chrome, cached; delete to refresh).
 Avatar = avatar > Luma avatar > apple-touch-icon > favicon.
+
+enemies.json = the Enemies of Progress view (text only, no fetching). Keys, all required:
+name, url, group, exhibit (the famous example, a few words), blurb, source (URL backing the blurb), tags. Optional: source2 (second receipt).
+`python3 build.py --offline` reuses orgs.built.json (no network): for editing enemies.json or the template.
 """
 import json, re, sys, html, shutil, subprocess, urllib.request
 from html.parser import HTMLParser
@@ -142,16 +146,34 @@ def prune(built):
         if f"img/{f.name}" not in keep: print("  - pruned", f.name); f.unlink()
 
 
+ENEMY_KEYS = ("name", "url", "group", "exhibit", "blurb", "source", "tags")
+
+
+def enemies():
+    """No claim without a receipt: every entry needs every key, and links must be http(s)."""
+    f = D / "enemies.json"
+    es = json.loads(f.read_text()) if f.exists() else []
+    bad = [e.get("name", "?") for e in es
+           if any(not e.get(k) for k in ENEMY_KEYS) or not all(e.get(k, "http").startswith("http") for k in ("url", "source", "source2"))]
+    if bad: sys.exit(f"enemies.json: missing key or bad link in {', '.join(bad)}")
+    return [{**e, "slug": slugify(e["name"]), "no": i} for i, e in enumerate(es, 1)]
+
+
+inline = lambda data: json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+
+
 def main():
-    orgs = json.loads((D / "orgs.json").read_text())
-    built = [build(o) for o in orgs]
-    prune(built)
-    (D / "orgs.built.json").write_text(json.dumps(built, indent=1, ensure_ascii=False))
-    page = (D / "template.html").read_text().replace(
-        "/*DATA*/[]", json.dumps(built, ensure_ascii=False).replace("</", "<\\/"))
+    if "--offline" in sys.argv:
+        built = json.loads((D / "orgs.built.json").read_text())
+    else:
+        built = [build(o) for o in json.loads((D / "orgs.json").read_text())]
+        prune(built)
+        (D / "orgs.built.json").write_text(json.dumps(built, indent=1, ensure_ascii=False))
+    foes = enemies()
+    page = (D / "template.html").read_text().replace("/*DATA*/[]", inline(built)).replace("/*ENEMIES*/[]", inline(foes))
     (D / "index.html").write_text(page)
     miss = [o["name"] for o in built if not o["img"]]
-    print(f"{len(built)} orgs → index.html" + (f"; no image: {', '.join(miss)}" if miss else ""))
+    print(f"{len(built)} orgs, {len(foes)} enemies → index.html" + (f"; no image: {', '.join(miss)}" if miss else ""))
 
 
 if __name__ == "__main__":
