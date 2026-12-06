@@ -483,10 +483,10 @@
   ],
   "slug": "centre-for-london",
   "og": {
-   "title": "One moment, please...",
-   "description": "",
-   "image": null,
-   "icon": "data:,"
+   "title": "Centre for London",
+   "description": "Centre for London finds new solutions to the capital’s challenges. We publish research. We hold events. We collaborate and influence.",
+   "image": "https://centreforlondon.org/wp-content/uploads/2023/04/CFL-PRESS-animation1-1200x450.gif",
+   "icon": "https://centreforlondon.org/wp-content/themes/cfl-update/favicon/apple-touch-icon.png"
   },
   "img": "img/centre-for-london.gif",
   "avatar": "img/centre-for-london-icon.png",
@@ -581,6 +581,29 @@
   "img": "img/civic-future.jpg",
   "avatar": "img/civic-future-icon.png",
   "luma_url": null
+ },
+ {
+  "name": "UnHerd",
+  "url": "https://unherd.com",
+  "lean": "nonpartisan",
+  "group": "Science & culture",
+  "luma": "cal-4BmpF2n63Zr5MKg",
+  "blurb": "Heterodox magazine with a members' club in Westminster: talks, debates and masterclasses, including the case for Anglofuturism.",
+  "tags": [
+   "culture",
+   "publication",
+   "runs events"
+  ],
+  "slug": "unherd",
+  "og": {
+   "title": "UnHerd | Ideas you won't hear elsewhere",
+   "description": "Challenging the herd with new and bold thinking in philosophy, politics and culture.",
+   "image": "https://unherd.com/wp-content/uploads/2018/10/placeholder.png",
+   "icon": "https://unherd.com/wp-content/uploads/2019/09/cropped-favicon.jpg?w=180"
+  },
+  "img": "img/unherd.png",
+  "avatar": "img/unherd-icon.png",
+  "luma_url": "https://luma.com/unherd"
  },
  {
   "name": "Future: UK",
@@ -804,9 +827,9 @@
   ],
   "slug": "deep-tech-london",
   "og": {
-   "title": "Deep Tech London — Summit, 8 October 2026",
-   "description": "The Deep Tech London Summit: 500 founders, engineers, scientists and investors in Shoreditch on 8 October 2026 — the headline day of a city-wide festival running 5–11 October.",
-   "image": "https://deeptech.london/opengraph-image.png?opengraph-image.b3958605.png",
+   "title": "Deep Tech London · September 2027",
+   "description": "Deep Tech London returns in September 2027. The 2026 Summit brought 500 founders, engineers, scientists and investors and 50 deep tech startups to Shoreditch. Watch the talks and join the waitlist to hear the dates first.",
+   "image": "https://deeptech.london/opengraph-image.png?opengraph-image.88a37451.png",
    "icon": "https://www.deeptech.london/apple-icon.png?apple-icon.2007b89b.png"
   },
   "img": "img/deep-tech-london.jpg",
