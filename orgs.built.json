@@ -905,5 +905,132 @@
   "img": "img/forest-city.jpg",
   "avatar": "img/forest-city-icon.ico",
   "luma_url": null
+ },
+ {
+  "name": "Prosperity Institute",
+  "url": "https://www.prosperity.com",
+  "lean": "right",
+  "group": "Ideas & policy",
+  "blurb": "The renamed Legatum Institute: Westminster think tank on growth, prosperity and Britain's place in the world, with a regular events programme.",
+  "tags": [
+   "economy",
+   "think tank",
+   "runs events"
+  ],
+  "slug": "prosperity-institute",
+  "og": {
+   "title": "Prosperity Institute",
+   "description": "The Prosperity Institute is committed to advancing and protecting the principles and ideas that create national prosperity.",
+   "image": "https://www.prosperity.com/wp-content/uploads/2025/01/prosperity-social-cover.jpg",
+   "icon": "https://www.prosperity.com/wp-content/themes/honey-starter-theme/assets/images/favicon.png"
+  },
+  "img": "img/prosperity-institute.jpg",
+  "avatar": null,
+  "luma_url": null
+ },
+ {
+  "name": "UK Dynamism Fund",
+  "url": "https://www.ukdynamism.fund",
+  "lean": "nonpartisan",
+  "group": "Funders & prizes",
+  "blurb": "Grants of £5k to £500k for the people building UK dynamism: talent, science and tech, institutions and culture. Anchor-funded by XTX Markets.",
+  "tags": [
+   "grants",
+   "microgrants"
+  ],
+  "slug": "uk-dynamism-fund",
+  "og": {
+   "title": "UK Dynamism Fund",
+   "description": "UKDF is a philanthropic fund that exists to rally, fund and support the people and organisations building UK dynamism.",
+   "image": "https://storage.ghost.io/c/9e/d9/9ed98a9c-e9da-44c7-b0da-827aaffde253/content/images/2026/10/social-image.png",
+   "icon": "https://storage.ghost.io/c/9e/d9/9ed98a9c-e9da-44c7-b0da-827aaffde253/content/images/size/w256h256/2026/10/publication-icon.png"
+  },
+  "img": "img/uk-dynamism-fund.png",
+  "avatar": "img/uk-dynamism-fund-icon.png",
+  "luma_url": null
+ },
+ {
+  "name": "British Cræft Prize",
+  "url": "https://nationofartisans.substack.com/p/introducing-the-british-crft-prize",
+  "lean": "nonpartisan",
+  "group": "Funders & prizes",
+  "blurb": "£110k prize from Nation of Artisans for ideas that fuse Britain's heritage crafts with advanced technology. Partnered with the Centre for British Progress.",
+  "tags": [
+   "prize",
+   "craft",
+   "technology"
+  ],
+  "slug": "british-cr-ft-prize",
+  "og": {
+   "title": "Open Call: The Cræft Prize",
+   "description": "A £110,000 award to unleash the maverick artisan-technologists of the world.",
+   "image": "https://substackcdn.com/image/fetch/$s_!jDcD!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.5346!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca6066d2-fb4e-43af-b5e3-a9ea99869cf2_2880x1620.jpeg",
+   "icon": "https://substackcdn.com/image/fetch/$s_!1Tc3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F08235e37-f82b-49ca-809a-44e37715fa40%2Fapple-touch-icon-57x57.png"
+  },
+  "img": "img/british-cr-ft-prize.jpg",
+  "avatar": "img/british-cr-ft-prize-icon.jpg",
+  "luma_url": null
+ },
+ {
+  "name": "Emergent Ventures",
+  "url": "https://www.mercatus.org/emergent-ventures",
+  "lean": "nonpartisan",
+  "group": "Funders & prizes",
+  "blurb": "Tyler Cowen's fast, no-strings grants for ambitious individuals with big ideas, plenty of them British.",
+  "tags": [
+   "grants",
+   "talent"
+  ],
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Tyler_Cowen_1.jpg/960px-Tyler_Cowen_1.jpg",
+  "slug": "emergent-ventures",
+  "og": {},
+  "img": "img/emergent-ventures.jpg",
+  "avatar": null,
+  "luma_url": null
+ },
+ {
+  "name": "Renaissance Philanthropy",
+  "url": "https://www.renaissancephilanthropy.org",
+  "lean": "nonpartisan",
+  "group": "Funders & prizes",
+  "luma": "cal-eWAWeVYRjZS0JSh",
+  "blurb": "Builds and runs science and technology funds for philanthropists; incubator of the UK Dynamism Fund.",
+  "tags": [
+   "grants",
+   "science",
+   "runs events"
+  ],
+  "slug": "renaissance-philanthropy",
+  "og": {
+   "title": "Renaissance Philanthropy – A brighter future for all through science, technology, and innovation",
+   "description": "Renaissance Philanthropy is a nonprofit that designs, incubates, and manages  time-bound, thesis-driven philanthropic funds for science, technology, and innovation. Led by Tom Kalil and Kumar Garg, the organization has catalyzed $533M in philanthropic capital since 2024.",
+   "image": "http://static1.squarespace.com/static/690219bbb16d78547166393d/t/69aae2bd03fdb719f5801142/1772806845606/renaissance-philanthropy.png?format=1500w",
+   "icon": "https://images.squarespace-cdn.com/content/v1/690219bbb16d78547166393d/1761745464482-MLLR8W3OLHRRNE0W6PYH/favicon.ico?format=100w"
+  },
+  "img": "img/renaissance-philanthropy.png",
+  "avatar": "img/renaissance-philanthropy-icon.png",
+  "luma_url": "https://luma.com/renaissancephilanthropy"
+ },
+ {
+  "name": "XTX Markets",
+  "url": "https://www.xtxmarkets.com",
+  "lean": "nonpartisan",
+  "group": "Funders & prizes",
+  "blurb": "London trading firm and one of the biggest private backers of British science: maths PhDs, AI for Maths, the Global Talent Fund and the UK Dynamism Fund.",
+  "tags": [
+   "grants",
+   "science",
+   "talent"
+  ],
+  "slug": "xtx-markets",
+  "og": {
+   "title": "Home | XTX Markets",
+   "description": "XTX Markets is a leading algorithmic trading firm which uses state-of-the-art machine learning technology to produce price forecasts for over 50,000 financial instruments across equities, fixed income, currencies, commodities and crypto. It uses those forecasts to trade on exchanges and alternative trading venues, and to offer differentiated liquidity directly to clients worldwide. The firm trades over $250bn a day across 35 countries and has over 250 employees based in London, Singapore, New York, Paris, Bristol, Mumbai, Yerevan and Kajaani.",
+   "image": "https://www.xtxmarkets.com/assets/opengraph.png",
+   "icon": "https://www.xtxmarkets.com/apple-touch-icon.png"
+  },
+  "img": "img/xtx-markets.png",
+  "avatar": "img/xtx-markets-icon.png",
+  "luma_url": null
  }
 ]
